@@ -1,2 +1,2 @@
-Welcome to the backend-arg-pro wiki!![base de datos con las relaciones]
-(https://firebasestorage.googleapis.com/v0/b/frontend-argentina-programa.appspot.com/o/base%20de%20datos.png?alt=media&token=1a065806-4dfa-461c-8482-d1447fae01bd)
+aqui una imagen de la base de datos con las relaciones
+https://firebasestorage.googleapis.com/v0/b/frontend-argentina-programa.appspot.com/o/base%20de%20datos.png?alt=media&token=1a065806-4dfa-461c-8482-d1447fae01bd
